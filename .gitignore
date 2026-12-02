@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+build/
+results/
+logs/
+out/
+.DS_Store
+data/*/
+!data/SOURCES.md
+!data/SHA256SUMS
+!data/fetch_data.sh

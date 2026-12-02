@@ -76,7 +76,7 @@ python experiments/f2_withheld.py --out results/f2_withheld.json     # German en
 python experiments/invariance_detail.py --pairs 300_ieee:109 --out results/f1_invariance_detail.json
 ```
 
-The summary records of the reporting runs are included in `results/summary/`. `results/summary/pair_level.csv` has one row per scenario pair, cell and revert size with the shared-mask means;
+The raw records of all runs are included in `results/` (one JSON file per run; canonical-selection runs in `results/canonical/`), and their summaries in `results/summary/`. `results/summary/pair_level.csv` has one row per scenario pair, cell and revert size with the shared-mask means;
 `pair_tests.csv` the 16 contrasts with raw and Holm-adjusted p-values; `pair_robustness.csv` the same statistics with
 outcomes from every solver configuration and on hybrid-identifiable indicators. Tier 1 checks every margin of the
 tableau at the breakpoint; support thresholds are column-wise, and marginal faces are range-checked

@@ -1,0 +1,37 @@
+path,node,top_straight,top_path,same,max_abs_diff_TWh
+blocks012,Lignite,nuclear_closing,nuclear_closing,True,0.29022232502959294
+blocks012,Hard coal,gas_price,gas_price,True,4.124794227692306
+blocks012,Natural gas,gas_price,gas_price,True,4.124794227692455
+blocks012,Coal (lignite + hard coal),gas_price,gas_price,True,4.124794227692246
+blocks021,Lignite,nuclear_closing,nuclear_closing,True,2.466618483724157
+blocks021,Hard coal,gas_price,gas_price,True,4.124794227692306
+blocks021,Natural gas,gas_price,gas_price,True,4.124794227692455
+blocks021,Coal (lignite + hard coal),gas_price,gas_price,True,4.124794227692246
+blocks102,Lignite,nuclear_closing,nuclear_closing,True,0.29022232502959294
+blocks102,Hard coal,gas_price,gas_price,True,6.271938333840966
+blocks102,Natural gas,gas_price,gas_price,True,6.2719383338409065
+blocks102,Coal (lignite + hard coal),gas_price,gas_price,True,6.271938333840728
+blocks120,Lignite,nuclear_closing,nuclear_closing,True,0.29022232502959855
+blocks120,Hard coal,gas_price,gas_price,True,4.621832478645831
+blocks120,Natural gas,gas_price,gas_price,True,4.621832478645712
+blocks120,Coal (lignite + hard coal),gas_price,gas_price,True,4.621832478645683
+blocks201,Lignite,nuclear_closing,nuclear_closing,True,2.466618483724158
+blocks201,Hard coal,gas_price,gas_price,True,1.7822929839880635
+blocks201,Natural gas,gas_price,gas_price,True,1.4742126668345183
+blocks201,Coal (lignite + hard coal),gas_price,gas_price,True,0.9959086992164254
+blocks210,Lignite,nuclear_closing,nuclear_closing,True,2.466618483724158
+blocks210,Hard coal,gas_price,gas_price,True,4.621832478645831
+blocks210,Natural gas,gas_price,gas_price,True,4.621832478645712
+blocks210,Coal (lignite + hard coal),gas_price,gas_price,True,4.621832478645683
+random0,Lignite,nuclear_closing,nuclear_closing,True,0.10411489667616784
+random0,Hard coal,gas_price,gas_price,True,94.86607274007027
+random0,Natural gas,gas_price,gas_price,True,94.86607274007011
+random0,Coal (lignite + hard coal),gas_price,gas_price,True,94.8660727400703
+random1,Lignite,nuclear_closing,nuclear_closing,True,0.929125014589779
+random1,Hard coal,gas_price,gas_price,True,83.55582678352434
+random1,Natural gas,gas_price,gas_price,True,83.5558267835242
+random1,Coal (lignite + hard coal),gas_price,gas_price,True,83.55582678352441
+random2,Lignite,nuclear_closing,nuclear_closing,True,0.040893797195281835
+random2,Hard coal,gas_price,gas_price,True,24.11516350347522
+random2,Natural gas,gas_price,gas_price,True,24.11516350347513
+random2,Coal (lignite + hard coal),gas_price,gas_price,True,24.11516350347531

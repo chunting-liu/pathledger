@@ -3,7 +3,8 @@ __pycache__/
 .venv/
 .pytest_cache/
 build/
-results/
+results/*
+!results/summary/
 logs/
 out/
 .DS_Store

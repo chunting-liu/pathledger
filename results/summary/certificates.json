@@ -1,0 +1,216 @@
+{
+ "F1": {
+  "pairs": 39,
+  "unsolved": 0,
+  "tiers": {
+   "2": 574,
+   "None": 4,
+   "1": 15
+  },
+  "legacy_tier1": 584,
+  "legacy_tier1_now": {
+   "2": 565,
+   "None": 4,
+   "1": 15
+  },
+  "legacy_push_max_diff": 1.5741188352791369e-09,
+  "legacy_push_n_diff_gt_1e6": 0,
+  "units": {
+   "pid": 3472,
+   "nonpid": 88,
+   "nonunit_pid": 234,
+   "nonunit_nonpid": 0
+  },
+  "uncertified": {
+   "total": 0,
+   "unit": 0,
+   "nonunit": 0
+  },
+  "marginal_points": 0,
+  "ranging": {
+   "decisions": 6700,
+   "agree": 6697,
+   "max_range_rs_ident": 0.0042489152546068
+  },
+  "invariance": {
+   "runs": 99,
+   "same_pid": 99,
+   "max_rel": 17.733666787897732,
+   "n_rel_gt_1e6": 8,
+   "detail": [
+    {
+     "variant": "dual/redundant",
+     "same_pid": true,
+     "max_rel": 0.38626329644928314,
+     "max_abs": 54.280826076582684,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 1.1213573163235886,
+     "max_abs": 530.0611452288074,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 1.7785478651578224,
+     "max_abs": 985.83920313555,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 0.0808206749263198,
+     "max_abs": 15.993853422440225,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 17.733666787897732,
+     "max_abs": 159.55012305569107,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 2.116330826860411,
+     "max_abs": 56.04091880969554,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 0.00014289300688385964,
+     "max_abs": 0.00014289300688385964,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": true,
+     "max_rel": 1.5842562237367282e-06,
+     "max_abs": 7.92128111868351e-05,
+     "status": "ok"
+    }
+   ]
+  },
+  "tau_flips": {
+   "1e-10": 0,
+   "1e-09": 0,
+   "1e-08": 0,
+   "1e-06": 0,
+   "1e-05": 0,
+   "0.0001": 0
+  },
+  "legacy_uncert_maxJ": 122.12244059818113
+ },
+ "F3": {
+  "pairs": 64,
+  "unsolved": 0,
+  "tiers": {
+   "2": 2362,
+   "1": 32
+  },
+  "legacy_tier1": 852,
+  "legacy_tier1_now": {
+   "2": 820,
+   "1": 32
+  },
+  "legacy_push_max_diff": 6.6702361809876384e-12,
+  "legacy_push_n_diff_gt_1e6": 0,
+  "units": {
+   "pid": 9158,
+   "nonpid": 46,
+   "nonunit_pid": 5108,
+   "nonunit_nonpid": 0
+  },
+  "uncertified": {
+   "total": 2,
+   "unit": 2,
+   "nonunit": 0
+  },
+  "marginal_points": 7,
+  "ranging": {
+   "decisions": 19200,
+   "agree": 19155,
+   "max_range_rs_ident": 13.27642588186427
+  },
+  "invariance": {
+   "runs": 60,
+   "same_pid": 58,
+   "max_rel": 1.5789888450636636e-09,
+   "n_rel_gt_1e6": 0,
+   "detail": [
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": false,
+     "max_rel": 8.657608790493213e-13,
+     "max_abs": 1.2732925824820995e-11,
+     "status": "ok"
+    },
+    {
+     "variant": "dual/perm+scale",
+     "same_pid": false,
+     "max_rel": 8.08304934742818e-12,
+     "max_abs": 1.127773430198431e-10,
+     "status": "ok"
+    }
+   ]
+  },
+  "tau_flips": {
+   "1e-10": 0,
+   "1e-09": 0,
+   "1e-08": 0,
+   "1e-06": 0,
+   "1e-05": 0,
+   "0.0001": 0
+  },
+  "legacy_uncert_maxJ": null
+ },
+ "F2": {
+  "pairs": 1,
+  "unsolved": 0,
+  "tiers": {
+   "2": 1
+  },
+  "legacy_tier1": 0,
+  "legacy_tier1_now": {},
+  "legacy_push_max_diff": null,
+  "legacy_push_n_diff_gt_1e6": 0,
+  "units": {
+   "pid": 14,
+   "nonpid": 135,
+   "nonunit_pid": 16,
+   "nonunit_nonpid": 5
+  },
+  "uncertified": {
+   "total": 0,
+   "unit": 0,
+   "nonunit": 0
+  },
+  "marginal_points": 0,
+  "ranging": {
+   "decisions": 300,
+   "agree": 290,
+   "max_range_rs_ident": 0.14466872906854178
+  },
+  "invariance": {
+   "runs": 2,
+   "same_pid": 2,
+   "max_rel": 7.561581511227716e-14,
+   "n_rel_gt_1e6": 0,
+   "detail": []
+  },
+  "tau_flips": {
+   "1e-10": 0,
+   "1e-09": 0,
+   "1e-08": 0,
+   "1e-06": 0,
+   "1e-05": 0,
+   "0.0001": 0
+  },
+  "legacy_uncert_maxJ": null
+ }
+}
